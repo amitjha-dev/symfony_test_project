@@ -1,0 +1,11 @@
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
+
+dashboard_controllers:
+    resource:
+        path: ../src/Dashboard/Presentation/Controller/
+        namespace: App\Dashboard\Presentation\Controller
+    type: attribute
