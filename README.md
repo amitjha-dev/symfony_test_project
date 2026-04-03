@@ -8,8 +8,8 @@ This is a modular Symfony-based application designed with clean architecture pri
 # 🏗️ Architecture Overview
 
 ## 🔹 Framework & Core Stack
-- Symfony Framework
-- PHP (>=8.x)
+- Symfony Framework (Version: 7)
+- PHP (V: 8.3)
 - Doctrine ORM
 - Symfony Messenger
 - Twig
